@@ -7,6 +7,7 @@
   <img src="https://github.com/user-attachments/assets/..." alt="Preview" />
   Note: make sure to adjust image size if applicable
   -->
+  <img width="1599" height="949" alt="image" src="https://github.com/user-attachments/assets/69aa76a7-7e02-4bab-bcff-1fbcc54052e2" />
 </div>
 
 ## Usage
